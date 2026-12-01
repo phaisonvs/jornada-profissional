@@ -11,7 +11,7 @@ const decisionItems = [
   {
     title: "Remuneração",
     description:
-      "Adequação de responsabilidade e senioridade com 65% de aumento salarial.",
+      "Adequação de responsabilidade e senioridade com 75% de aumento salarial.",
   },
 ];
 
